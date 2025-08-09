@@ -1,0 +1,362 @@
+# creacion de clase padre
+class Pokemon:
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision):
+        self.nombre = nombre
+        self.vida = vida
+        self.ataque = ataque
+        self.defensa = defensa
+        self.velocidad = velocidad
+        self.precision = precision
+
+    def atacar(self):
+        print(f"{self.nombre} a usado el ataque basico.")
+
+    def turno(self):
+        print(f"{self.turno} a usado su turno.")
+
+    def habilidad(self):
+        print(f"{self.habilidad} a usado su habilidad especial.")
+
+# Planta
+class Planta(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, curacion, regeneracion):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.curacion = curacion
+        self.regeneracion = regeneracion
+        self.dano_hoja_afilada = 70
+        self.dano_latigo_cepa = 50
+        self.dano_drenadoras = 40
+
+    def Hoja_afilada(self):
+        print(f"{self.nombre} a usado Hoja afilada causando {self.dano_hoja_afilada} de daño.")
+
+    def Latigo_cepa(self):
+        print(f"{self.nombre} a usado Latigo cepa causando {self.dano_latigo_cepa} de daño.")
+
+    def Drenadoras(self):
+        print(f"{self.nombre} a usado Drenadoras causando {self.dano_drenadoras} de daño.")
+
+# Fuego
+class Fuego(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, Quemar, Atizar):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.Quemar = Quemar
+        self.Atizar = Atizar
+        self.dano_llamarada = 90
+        self.dano_patada_ignea = 80
+        self.dano_tormenta_carmesi = 120
+
+    def Llamarada(self):
+        print(f"{self.nombre} a usado Llamarada causando {self.dano_llamarada} de daño.")
+
+    def Patada_Ignea(self):
+        print(f"{self.nombre} a usado Patada Ignea causando {self.dano_patada_ignea} de daño.")
+
+    def Tormenta_Carmesi(self):
+        print(f"{self.nombre} a usado Tormenta Carmesi causando {self.dano_tormenta_carmesi} de daño.")
+
+# Agua
+class Agua(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, Surf, Curacion):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.Surf = Surf
+        self.Curacion = Curacion
+        self.dano_hidrobomba = 90
+        self.dano_torbellino = 60
+        self.dano_hidrobazuca = 120
+
+    def Hidrobomba(self):
+        print(f"{self.nombre} a usado Hidrobomba causando {self.dano_hidrobomba} de daño.")
+
+    def Torbellino(self):
+        print(f"{self.nombre} a usado Torbellino causando {self.dano_torbellino} de daño.")
+
+    def Hidrobazuca(self):
+        print(f"{self.nombre} a usado Hidrobazuca causando {self.dano_hidrobazuca} de daño.")
+
+# Rayo
+class Rayo(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, Agilidad, Voltaje):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.Agilidad = Agilidad
+        self.Voltaje = Voltaje
+        self.dano_impactrueno = 50
+        self.dano_electrobola = 80
+        self.dano_flecha_electrica = 100
+
+    def Impactrueno(self):
+        print(f"{self.nombre} a usado Impactrueno causando {self.dano_impactrueno} de daño.")
+
+    def Electrobola(self):
+        print(f"{self.nombre} a usado Electrobola causando {self.dano_electrobola} de daño.")
+
+    def Flecha_Electrica(self):
+        print(f"{self.nombre} a usado Flecha Electrica causando {self.dano_flecha_electrica} de daño.")
+
+# Psiquico
+class Psiquico(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, Psicosis, Meditacion):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.Psicosis = Psicosis
+        self.Meditacion = Meditacion
+        self.dano_esfera_psiquica = 90
+        self.dano_hypnorayo = 70
+        self.dano_disparo_embrujado = 100
+
+    def Esfera_Psiquica(self):
+        print(f"{self.nombre} a usado Esfera Psiquica causando {self.dano_esfera_psiquica} de daño.")
+
+    def HypnoRayo(self):
+        print(f"{self.nombre} a usado HypnoRayo causando {self.dano_hypnorayo} de daño.")
+
+    def Disparo_Embrujado(self):
+        print(f"{self.nombre} a usado Disparo Embrujado causando {self.dano_disparo_embrujado} de daño.")
+
+# Lucha
+class Lucha(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, Entrenador, MegaDefensa):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.Entrenador = Entrenador
+        self.MegaDefensa = MegaDefensa
+        self.dano_sismico = 80
+        self.dano_triturar = 90
+        self.dano_mega_puno = 100
+
+    def Sismico(self):
+        print(f"{self.nombre} a usado Sismico causando {self.dano_sismico} de daño.")
+
+    def Triturar(self):
+        print(f"{self.nombre} a usado Triturar causando {self.dano_triturar} de daño.")
+
+    def Mega_Puño(self):
+        print(f"{self.nombre} a usado Mega Puño causando {self.dano_mega_puno} de daño.")
+
+# Oscuro
+class Oscuro(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, CaraSusto, Siniestro):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.CaraSusto = CaraSusto
+        self.Siniestro = Siniestro
+        self.dano_catastrofe_espiral = 110
+        self.dano_toxico = 50
+        self.dano_rayo_confuso = 70
+
+    def Catastrofe_Espiral(self):
+        print(f"{self.nombre} a usado Catastrofe Espiral causando {self.dano_catastrofe_espiral} de daño.")
+
+    def Toxico(self):
+        print(f"{self.nombre} a usado Toxico causando {self.dano_toxico} de daño.")
+
+    def Rayo_Confuso(self):
+        print(f"{self.nombre} a usado Rayo Confuso causando {self.dano_rayo_confuso} de daño.")
+
+# Metalico
+class Metalico(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, DefensaFerrea, Afilamiento):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.DefensaFerrea = DefensaFerrea
+        self.Afilamiento = Afilamiento
+        self.dano_impacto_pesado = 90
+        self.dano_golpe_cabeza = 70
+        self.dano_brecha = 110
+
+    def Impacto_Pesado(self):
+        print(f"{self.nombre} a usado Impacto Pesado causando {self.dano_impacto_pesado} de daño.")
+
+    def Golpe_Cabeza(self):
+        print(f"{self.nombre} a usado Golpe Cabeza causando {self.dano_golpe_cabeza} de daño.")
+
+    def Brecha(self):
+        print(f"{self.nombre} a usado Brecha causando {self.dano_brecha} de daño.")
+
+# Dragon
+class Dragon(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, DanzadeEspadas, Carbonizador):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.DanzadeEspadas = DanzadeEspadas
+        self.Carbonizador = Carbonizador
+        self.dano_garra_dragon = 85
+        self.dano_cometa_draco = 130
+        self.dano_ataque_lineal = 100
+
+    def Garra_Dragon(self):
+        print(f"{self.nombre} a usado Garra Dragon causando {self.dano_garra_dragon} de daño.")
+
+    def Cometa_Draco(self):
+        print(f"{self.nombre} a usado Cometa Draco causando {self.dano_cometa_draco} de daño.")
+
+    def Ataque_Lineal(self):
+        print(f"{self.nombre} a usado Ataque Lineal causando {self.dano_ataque_lineal} de daño.")
+
+# Normal
+class Normal(Pokemon):
+    def __init__(self, nombre, vida, ataque, defensa, velocidad, precision, Agilidad, MegaAtaque):
+        super().__init__(nombre, vida, ataque, defensa, velocidad, precision)
+        self.Agilidad = Agilidad
+        self.MegaAtaque = MegaAtaque
+        self.dano_placaje = 50
+        self.dano_fuerza_definitiva = 90
+        self.dano_estallido_vigoroso = 110
+
+    def Placaje(self):
+        print(f"{self.nombre} a usado Placaje causando {self.dano_placaje} de daño.")
+
+    def Fuerza_Definitiva(self):
+        print(f"{self.nombre} a usado Fuerza Definitiva causando {self.dano_fuerza_definitiva} de daño.")
+
+    def Estallido_Vigoroso(self):
+        print(f"{self.nombre} a usado Estallido Vigoroso causando {self.dano_estallido_vigoroso} de daño.")
+
+
+Pl1 = Planta("Venosaur", 800, 300, 300, 50, 50, "Curacion", "Regeneracion")
+Pl2 = Planta("Meowscarada", 400, 250, 200, 90, 60, "Curacion", "Regeneracion")
+Pl3 = Planta("Decidueye", 400, 250, 250, 90, 90, "Curacion", "Regeneracion")
+##
+Fu1= Fuego("Charizard", 600, 300, 300, 70, 60,"Quemar","Atizar")
+Fu2= Fuego("Incineroar", 600, 350, 350, 50, 60,"Quemar","Atizar")    
+Fu3= Fuego("Infernape", 400, 350, 250, 90, 50,"Quemar","Atizar")
+##
+Ag1= Agua("Blastoise", 700, 300, 300, 40, 60,"Surf","Curacion")
+Ag2= Agua("Gyarados", 500, 400, 200, 60, 60,"Surf","Curacion")              
+Ag3= Agua("Greninja", 350, 300, 200, 90, 90,"Surf","Curacion")
+##
+Ra1= Rayo("Pikachu", 300, 300, 200, 100, 50,"Agilidad","Voltaje")
+Ra2= Rayo("Zapdos", 700, 350, 450, 80, 70,"Agilidad","Voltaje")
+Ra3= Rayo("Luxray", 600, 300, 250, 70, 70,"Agilidad","Voltaje")
+##
+Ps1= Psiquico("Mewtwo", 700, 350, 450, 70, 60,"Psicosis","Meditacion")
+Ps2= Psiquico("Gengar", 500, 300, 300, 90, 60,"Psicosis","Meditacion")
+Ps3= Psiquico("Mismagius", 400, 350, 200, 90, 70,"Psicosis","Meditacion")
+##
+Lu1= Lucha("Lycanroc", 400, 400, 300, 70, 70,"Entrenador","MegaDefensa")
+Lu2= Lucha("Lucario", 500, 350, 350, 70, 70,"Entrenador","MegaDefensa")
+Lu3= Lucha("Machamp", 600, 350, 400, 70, 70,"Entrenador","MegaDefensa")
+##
+Os1= Oscuro("Darkrai", 600, 300, 300, 60, 60,"CaraSusto","Siniestro")
+Os2= Oscuro("Toxicroak", 400, 300, 250, 80, 80,"CaraSusto","Siniestro")
+Os3= Oscuro("Spiritomb", 400, 300, 200, 40, 60,"CaraSusto","Siniestro")
+##
+Me1= Metalico("Melmetal", 800, 400, 400, 30, 40,"DefensaFerrea","Afilamiento")
+Me2= Metalico("Solgaleo", 800, 400, 300, 40, 50,"DefensaFerrea","Afilamiento")
+Me3= Metalico("Aggron", 700, 400, 350, 50, 50,"DefensaFerrea","Afilamiento")
+##
+Dr1= Dragon("Garchomp", 700, 350, 350, 60, 70,"DanzadeEspadas","Carbonizador")
+Dr2= Dragon("Dragonite", 700, 350, 300, 60, 60,"DanzadeEspadas","Carbonizador")
+Dr3= Dragon("Giratina", 700, 400, 400, 50, 50,"DanzadeEspadas","Carbonizador")
+##
+No1= Normal("Snorlax", 800, 450, 450, 15, 20,"Agilidad","MegaAtaque")
+No2= Normal("Pidgeot", 350, 350, 250, 80, 70,"Agilidad","MegaAtaque")
+No3= Normal("Arceus", 950, 500, 500, 95, 95,"Agilidad","MegaAtaque")
+
+Personajes=(Pl1,Pl2,Pl3,Fu1,Fu2,Fu3,Ag1,Ag2,Ag3,Ra1,Ra2,Ra3,Ps1,Ps2,Ps3,Lu1,Lu2,Lu3,Os1,Os2,Os3,Me1,Me2,Me3,Dr1,Dr2,Dr3,No1,No2,No3)
+
+import tkinter as tk
+from tkinter import messagebox
+import random
+
+def calcular_dano(atacante, defensor, dano_base):
+    if random.randint(1, 100) > atacante.precision:
+        return None  
+    defensor.vida -= dano_base
+    return dano_base
+
+class JuegoPokemon:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("Selección de Pokémon")
+        
+        self.jugador = None
+        self.cpu = None
+        
+        self.frame_seleccion = tk.Frame(root)
+        self.frame_seleccion.pack()
+        
+        tk.Label(self.frame_seleccion, text="Selecciona tu Pokémon").pack()
+        
+        for p in Personajes:
+            tk.Button(self.frame_seleccion, text=p.nombre, command=lambda poke=p: self.seleccionar_pokemon(poke)).pack(fill="x")
+    
+    def seleccionar_pokemon(self, pokemon):
+        self.jugador = pokemon
+        self.cpu = random.choice(Personajes)
+        while self.cpu == self.jugador:
+            self.cpu = random.choice(Personajes)
+        messagebox.showinfo("Combate", f"¡Has elegido a {self.jugador.nombre}!\nEl CPU eligió a {self.cpu.nombre}")
+        self.iniciar_combate()
+    
+    def iniciar_combate(self):
+        self.frame_seleccion.destroy()
+        
+        self.frame_combate = tk.Frame(self.root)
+        self.frame_combate.pack()
+        
+        self.lbl_jugador = tk.Label(self.frame_combate, text=f"{self.jugador.nombre} - Vida: {self.jugador.vida}")
+        self.lbl_jugador.pack()
+        
+        self.lbl_cpu = tk.Label(self.frame_combate, text=f"{self.cpu.nombre} - Vida: {self.cpu.vida}")
+        self.lbl_cpu.pack()
+        
+        self.txt_log = tk.Text(self.frame_combate, height=10, width=50, state="disabled")
+        self.txt_log.pack(pady=5)
+        
+        tk.Label(self.frame_combate, text="Elige tu ataque:").pack()
+        
+        ataques = [m for m in dir(self.jugador) if callable(getattr(self.jugador, m)) and not m.startswith("__") and m[0].isupper()]
+        
+        for atk in ataques:
+            tk.Button(self.frame_combate, text=atk.replace("_", " "), command=lambda m=atk: self.turno_jugador(m)).pack(fill="x")
+    
+    def escribir_log(self, texto):
+        self.txt_log.config(state="normal")
+        self.txt_log.insert(tk.END, texto + "\n")
+        self.txt_log.see(tk.END)
+        self.txt_log.config(state="disabled")
+    
+    def turno_jugador(self, metodo):
+        ataque = getattr(self.jugador, metodo)
+        dano_base = getattr(self.jugador, f"dano_{metodo.lower()}", 50) 
+        ataque()
+        dano = calcular_dano(self.jugador, self.cpu, dano_base)
+        
+        if dano is None:
+            self.escribir_log(f"{self.jugador.nombre} intenta usar {metodo.replace('_', ' ')} pero falla.")
+        else:
+            self.escribir_log(f"{self.jugador.nombre} usa {metodo.replace('_', ' ')} y causa {dano} de daño.")
+        
+        self.actualizar_vidas()
+        
+        if self.cpu.vida <= 0:
+            self.escribir_log(f"¡{self.cpu.nombre} ha sido derrotado!")
+            messagebox.showinfo("Victoria", f"¡Has derrotado a {self.cpu.nombre}!")
+            self.root.quit()
+            return
+        
+        self.turno_cpu()
+    
+    def turno_cpu(self):
+        ataques = [m for m in dir(self.cpu) if callable(getattr(self.cpu, m)) and not m.startswith("__") and m[0].isupper()]
+        metodo = random.choice(ataques)
+        ataque = getattr(self.cpu, metodo)
+        dano_base = getattr(self.cpu, f"dano_{metodo.lower()}", 50) 
+        ataque()
+        dano = calcular_dano(self.cpu, self.jugador, dano_base)
+        
+        if dano is None:
+            self.escribir_log(f"{self.cpu.nombre} intenta usar {metodo.replace('_', ' ')} pero falla.")
+        else:
+            self.escribir_log(f"{self.cpu.nombre} usa {metodo.replace('_', ' ')} y causa {dano} de daño.")
+        
+        self.actualizar_vidas()
+        
+        if self.jugador.vida <= 0:
+            self.escribir_log(f"¡{self.jugador.nombre} ha sido derrotado!")
+            messagebox.showinfo("Derrota", f"{self.cpu.nombre} te ha derrotado...")
+            self.root.quit()
+    
+    def actualizar_vidas(self):
+        self.lbl_jugador.config(text=f"{self.jugador.nombre} - Vida: {max(0, self.jugador.vida)}")
+        self.lbl_cpu.config(text=f"{self.cpu.nombre} - Vida: {max(0, self.cpu.vida)}")
+
+root = tk.Tk()
+juego = JuegoPokemon(root)
+root.mainloop()
